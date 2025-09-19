@@ -6,6 +6,20 @@ class SplashPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(body: Center(child: Image.asset(MainAssets.example)));
+    return Scaffold(
+      body: Center(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          spacing: Dimens.dp16,
+          children: [
+            Image.asset(MainAssets.example),
+            HeadingText(
+              'Splash',
+              style: TextStyle(color: context.theme.primaryColor),
+            ),
+          ],
+        ),
+      ),
+    );
   }
 }
